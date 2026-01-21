@@ -1,0 +1,122 @@
+.section {
+    padding: var(--section-padding) 0;
+    background: var(--color-bg-secondary);
+}
+
+.container {
+    max-width: var(--container-max);
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.45rem 1rem;
+    line-height: 1;
+    font-size: 0.7rem;
+    font-weight: 500;
+    color: var(--color-text-primary);
+    background: var(--color-accent-glow);
+    border: 1px solid var(--color-accent-border);
+    border-radius: 100px;
+    text-transform: none;
+    letter-spacing: 0.025em;
+    margin-bottom: 1.5rem;
+}
+
+.title {
+    font-family: var(--font-heading);
+    font-size: clamp(2rem, 4vw, 2.75rem);
+    font-weight: 400;
+    letter-spacing: -0.025em;
+    margin-bottom: 1rem;
+    color: var(--color-text-primary);
+}
+
+.subtitle {
+    font-family: var(--font-body);
+    font-size: 1.125rem;
+    color: var(--color-text-secondary);
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.7;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+.card {
+    background: linear-gradient(145deg, rgba(20, 20, 20, 0.8) 0%, rgba(17, 17, 17, 0.6) 100%);
+    border: 1px solid var(--color-border-subtle);
+    border-radius: 20px;
+    padding: 2.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    transition: all var(--transition-medium);
+}
+
+.card:hover {
+    border-color: var(--color-accent-border);
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-glow);
+}
+
+.iconContainer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 3.5rem;
+    height: 3.5rem;
+    background: var(--color-accent-glow);
+    border: 1px solid var(--color-accent-border);
+    border-radius: 14px;
+    margin-bottom: 1.5rem;
+    color: var(--color-text-primary);
+}
+
+.cardTitle {
+    font-size: 1.25rem;
+    font-weight: 500;
+    color: var(--color-text-primary);
+    margin-bottom: 1rem;
+    letter-spacing: -0.01em;
+}
+
+.cardDescription {
+    font-size: 1rem;
+    color: var(--color-text-secondary);
+    line-height: 1.6;
+}
+
+@media (min-width: 1024px) {
+    .grid {
+        grid-template-columns: repeat(10, 1fr);
+    }
+
+    .card:nth-child(1) {
+        grid-column: span 7;
+    }
+
+    .card:nth-child(2) {
+        grid-column: span 3;
+    }
+
+    .card:nth-child(3) {
+        grid-column: span 4;
+    }
+
+    .card:nth-child(4) {
+        grid-column: span 6;
+    }
+}
